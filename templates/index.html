@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Gallery</title>
+    <style>
+        body { font-family: Arial; text-align: center; }
+        img { width: 200px; margin: 10px; }
+    </style>
+</head>
+<body>
+    <h1>My Image Gallery</h1>
+    {% for image in images %}
+        <img src="{{ url_for('static', filename='images/' + image) }}">
+    {% endfor %}
+</body>
+</html>
